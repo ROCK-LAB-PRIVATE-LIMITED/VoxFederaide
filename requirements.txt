@@ -1,0 +1,11 @@
+fastapi>=0.120,<1
+filelock>=3,<4
+httpx>=0.28,<1
+huggingface-hub>=0.35,<3
+python-multipart>=0.0.20,<1
+textual>=5,<9
+uvicorn>=0.35,<1
+numpy>=1.26,<3
+sherpa-onnx>=1.12,<3
+websockets>=13,<18
+keyring>=25,<26
