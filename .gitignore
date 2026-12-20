@@ -1,0 +1,48 @@
+# Local voices and recordings are never source assets.
+/voices
+/shared-voices
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.opus
+
+# Credentials, configuration and runtime data.
+/accounts.json
+/voice-aliases.json
+/llama-server-api-key
+/llama-server.path
+/.env
+/.env.*
+*.pem
+*.key
+*.p12
+*.log
+*.lock
+/data/
+/.fedvoice/
+/logs/
+/models/
+/tts-models/
+/design-model/
+/bin/
+/build/
+*.gguf
+*.safetensors
+*.onnx
+
+# Python and editor output.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+design-venv/
+.DS_Store
+
+# Retired local prototype tools. The supported entry point is run.sh.
+/server_manager_tui.py
+/tts_proxy.py
+/test_tts_client.py
+/voice_designer_tui.py
